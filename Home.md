@@ -2,7 +2,7 @@ Menu
 * Dane
 * * etykieta
 * * * tytuł
-* * * kolor
+*   * kolor
 * * Wstawianie danych
 * Rodzaje wykresów
 * * liniowy
