@@ -1,7 +1,7 @@
 Menu
 * Dane
-* Wstawianie danych
- * etykieta
+* * etykieta
+* * Wstawianie danych
 * Rodzaje wykresów
 ** liniowy
 ** słupkowy poziomo
@@ -9,4 +9,4 @@ Menu
 ** kołowy
 ** punktowy
 * tytuł
-* 
+*
